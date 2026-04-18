@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KiosGamer - Layanan Top Up Resmi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="brand">
+                <img src="Asset/garena-logo.png" alt="Garena" class="garena-logo">
+                <div class="brand-text">
+                    <span class="top-text">Top Up Resmi</span>
+                    <span class="bot-text">Garena</span>
+                </div>
+            </div>
+            <div class="user-menu"><img src="Asset/user-avatar.png" class="avatar"></div>
+        </div>
+    </header>
+
+    <div class="banner-wrapper">
+        <div class="slider">
+            <div class="slide"><img src="Asset/benner-utama.png" alt="Banner Utama"></div>
+        </div>
+    </div>
+
+    <main class="main-content">
+        
+        <section class="game-selection">
+            <h2 class="section-title">Pilih Game</h2>
+            <div class="game-grid">
+                <div id="game-ff" class="game-item" onclick="selectGame('ff', this)">
+                    <img src="Asset/game-ff.png" alt="Free Fire">
+                    <p>Free Fire</p>
+                </div>
+                <div class="game-item" onclick="selectGame('other', this)">
+                    <img src="Asset/game-delta.png" alt="Delta Force">
+                    <p>Delta Force</p>
+                </div>
+                <div class="game-item" onclick="selectGame('other', this)">
+                    <img src="Asset/game-haikyu.png" alt="Haikyu">
+                    <p>HAIKYU!!</p>
+                </div>
+                <div class="game-item" onclick="selectGame('other', this)">
+                    <img src="Asset/game-undawn.png" alt="Undawn">
+                    <p>Undawn</p>
+                </div>
+                <div class="game-item" onclick="selectGame('other', this)">
+                    <img src="Asset/game-codm.png" alt="CODM">
+                    <p>Call of Duty: Mobile</p>
+                </div>
+                <div class="game-item" onclick="selectGame('other', this)">
+                    <img src="Asset/game-aov.png" alt="AOV">
+                    <p>Garena AOV</p>
+                </div>
+                <div class="game-item" onclick="selectGame('other', this)">
+                    <img src="Asset/game-speed.png" alt="SD">
+                    <p>Speed Drifters</p>
+                </div>
+                <div class="game-item" onclick="selectGame('other', this)">
+                    <img src="Asset/game-shell.png" alt="Shell">
+                    <p>Shell Top Up</p>
+                </div>
+            </div>
+        </section>
+
+        <div id="banner-ff-aman" class="jaminan-banner-wrapper" style="display: none;">
+            <div class="jaminan-banner" style="background: #f8f9fa; border: 1px solid #eee; padding: 10px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                <img src="Asset/game-ff.png" style="width: 30px; border-radius: 6px;">
+                <div>
+                    <h3 style="font-size: 14px; margin: 0;">Free Fire</h3>
+                    <p style="font-size: 11px; color: #888; margin: 0;">Layanan Top-Up Terjamin Aman</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="content-ff" style="display: none;">
+            
+            <section class="step-card no-border">
+                <h2 class="section-title">Event Spesial</h2>
+                <img src="Asset/event-banner.png" class="full-img" alt="Event" style="width: 100%; border-radius: 8px;">
+                <p class="event-desc" style="font-size: 12px; margin-top: 8px; color: #666;">Top Up dan dapet Fortune Ticket! raih BONUS item hingga Bundle Skull Hunter LANGKA!</p>
+            </section>
+
+            <section class="step-card">
+                <div class="step-header">
+                    <span class="step-number">1</span>
+                    <h3 class="step-title">Login</h3>
+                </div>
+                <div class="step-body">
+                    <label style="font-size: 13px; font-weight: bold; display: block; margin-bottom: 8px;">Player ID</label>
+                    <div class="input-group">
+                        <input type="text" placeholder="Isi Player ID disini" id="player-id">
+                        <button class="btn-cek">Cek ID</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="step-card">
+                <div class="step-header">
+                    <span class="step-number">2</span>
+                    <h3 class="step-title">Nominal Top-Up</h3>
+                </div>
+                
+                <div class="tab-menu">
+                    <button id="btn-pembelian" class="tab-btn active" onclick="switchTab('pembelian')">Pembelian</button>
+                    <button id="btn-redeem" class="tab-btn" onclick="switchTab('redeem')">Redeem Voucher</button>
+                </div>
+
+                <div id="tab-pembelian" class="tab-content active">
+                    <div class="nominal-grid">
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 1.000">💎 5</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 2.000">💎 12</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 8.000">💎 50</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 10.000">💎 70</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 12.500">💎 91</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 20.000">💎 140</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 50.000">💎 355</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 100.000">💎 720</div>
+                        <div class="nominal-item" onclick="selectNominal(this)" data-price="Rp 200.000">💎 1.450</div>
+                    </div>
+                    
+                    <h4 style="font-size: 13px; margin: 15px 0 10px;">Penawaran Spesial</h4>
+                    <div class="special-grid">
+                        <div class="special-card" onclick="selectNominal(this)" data-price="Rp 28.000">
+                            <img src="Asset/member-minguan.png">
+                            <p>Member Mingguan ⓘ</p>
+                        </div>
+                        <div class="special-card" onclick="selectNominal(this)" data-price="Rp 150.000">
+                            <img src="Asset/member-bulanan.png">
+                            <p>Member Bulanan ⓘ</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="step-card">
+                <div class="step-header">
+                    <span class="step-number">3</span>
+                    <h3 class="step-title">Metode Pembayaran</h3>
+                </div>
+                
+                <div class="payment-grid">
+                    <div class="payment-item" onclick="selectPayment(this)">
+                        <div class="badge-promo">🔥 PROMO HOT</div>
+                        <img src="Asset/logo-qris.png" alt="QRIS">
+                        <span class="price-display">Pilih Nominal</span>
+                    </div>
+                    <div class="payment-item" onclick="selectPayment(this)">
+                        <div class="badge-promo blue">PROMO</div>
+                        <img src="Asset/logo-dana.png" alt="DANA">
+                        <span class="price-display">Pilih Nominal</span>
+                    </div>
+                    <div class="payment-item" onclick="selectPayment(this)">
+                        <img src="Asset/logo-gopay.png" alt="GoPay">
+                        <span class="price-display">Pilih Nominal</span>
+                    </div>
+                    <div class="payment-item" onclick="selectPayment(this)">
+                        <div class="badge-promo">🔥 PROMO HOT</div>
+                        <img src="Asset/logo-shopeepay.png" alt="ShopeePay">
+                        <span class="price-display">Pilih Nominal</span>
+                    </div>
+                </div>
+
+                <button class="btn-buy-now" onclick="processOrder()">Beli Sekarang</button>
+            </section>
+        </div>
+
+        <div id="content-other" style="display: none; padding: 40px; text-align: center;">
+            <p style="color: #888;">Layanan untuk game ini belum tersedia.</p>
+        </div>
+
+    </main>
+
+    <div id="paymentModal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header-kios">
+                <button class="btn-kembali" onclick="closeModal()">Kembali</button>
+                <div class="timer-box" id="timer-display">Sisa waktu: 05:00</div>
+            </div>
+            
+            <div class="modal-body-kios">
+                <div class="game-info-header">
+                    <img src="Asset/game-ff.png" alt="Free Fire" class="mini-icon-game">
+                    <h2 style="font-size: 18px;">Free Fire</h2>
+                </div>
+
+                <div class="detail-list">
+                    <div class="detail-row">
+                        <span>Nominal Total</span>
+                        <span id="modal-nominal" class="val-blue">💎 0</span>
+                    </div>
+                    <div class="detail-row sub-row">
+                        <span>Nominal Awal</span>
+                        <span id="modal-awal">💎 0</span>
+                    </div>
+                    <div class="detail-row sub-row border-bot">
+                        <span>+ Bonus Top-up Pertama</span>
+                        <span id="modal-bonus" class="val-blue">💎 0</span>
+                    </div>
+                    <div class="detail-row">
+                        <span>Harga</span>
+                        <span id="modal-harga" class="val-bold">Rp 0</span>
+                    </div>
+                    <div class="detail-row">
+                        <span>Metode Pembayaran</span>
+                        <span id="modal-metode" class="val-bold">-</span>
+                    </div>
+                    <div class="detail-row">
+                        <span>Nama Akun</span>
+                        <span id="modal-akun">FB: @UserChecked</span>
+                    </div>
+                </div>
+
+                <div id="transfer-instruction" class="transfer-box" style="display: none;">
+                    <hr style="border: 0.5px solid #eee; margin-bottom: 15px;">
+                    <div id="qris-box" style="display: none;">
+                        <p style="font-size: 13px; font-weight: bold;">Scan QRIS RIDXZ OFFICIAL:</p>
+                        <img src="Asset/qris-store.png" class="qris-img">
+                    </div>
+                    <div id="dana-box" style="display: none;">
+                        <p style="font-size: 13px;">Transfer DANA ke:</p>
+                        <h2 class="rek-val">0895351749692</h2>
+                        <p style="font-size: 13px;">(A/N Nurhayati)</p>
+                    </div>
+                    <p class="instruksi">*Simpan bukti transfer untuk dikirim ke WhatsApp</p>
+                </div>
+                
+                <button id="btn-main-action" class="btn-lanjut" onclick="showTransferStep()">Lanjutkan ke Pembayaran</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
